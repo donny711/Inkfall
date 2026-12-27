@@ -4,6 +4,13 @@
 
 Inkfall is a local manga and webtoon reader in a single Python file. It has no
 dependencies: point it at a folder and read in your browser.
+## Screenshots 
+<img width="2544" height="1268" alt="image" src="https://github.com/user-attachments/assets/696b362c-31f2-41ec-9b89-494b47142336" />
+<img width="2555" height="1271" alt="image" src="https://github.com/user-attachments/assets/c1071558-9ccb-44cd-b25f-604871610421" />
+<img width="2544" height="1269" alt="image" src="https://github.com/user-attachments/assets/df4cacad-de8c-4b02-9884-91563dff4f7b" />
+<img width="2546" height="1266" alt="image" src="https://github.com/user-attachments/assets/563bd2e8-6994-4da6-afa1-024bae18524b" />
+
+
 
 ## Features
 
@@ -100,3 +107,6 @@ Try the reader with generated pages:
 python tests/make_dummy_library.py demo
 python inkfall.py demo/library
 ```
+
+## Author :
+https://github.com/donny711
